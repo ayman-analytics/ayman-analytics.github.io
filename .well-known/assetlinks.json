@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.ampupsolutions.ampup",
+        "sha256_cert_fingerprints": ["2E:47:58:8D:F5:52:5E:04:0B:A6:33:E7:84:98:48:81:58:70:51:02:3D:57:EB:DB:F4:E4:51:18:7D:D1:56:03"]
+      }
+    }]
